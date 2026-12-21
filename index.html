@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MCPUM Semarang</title>
+    <link rel="icon" id="tabIcon" />
+    <style>
+      html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+      iframe { width: 100%; height: 100%; border: none; display: block; }
+    </style>
+  </head>
+  <body>
+    <iframe id="appFrame"></iframe>
+    <script>
+      const idLogo = "1GgSJXMxhxvKzpVHfitsNzIoITnVbhrLR";
+      document.getElementById("tabIcon").href = "https://" + "drive.google" + ".com/thumbnail?id=" + idLogo + "&sz=w64&ext=.png";
+
+      const urlAsli = "https://" + "script.google" + ".com/macros/s/AKfycbz9lLJtFq1ab7SO9E4VH2ms6XhAFR5gZCzhQQhaV2wdxVmldV3DtMTVHaBRv35PtjaEMQ/exec";
+      document.getElementById("appFrame").src = urlAsli;
+    </script>
+  </body>
+</html>
